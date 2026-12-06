@@ -253,13 +253,20 @@ function handleCloseDayConfirm(payload: {
       <!-- Status Header -->
       <header class="rounded-3xl border border-zinc-800/90 bg-zinc-900/80 p-4 shadow-lg">
         <div class="flex items-start justify-between gap-2">
-          <div>
-            <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">
-              {{ store.state.season.name }}
-            </p>
-            <h1 class="mt-0.5 text-lg font-bold capitalize text-zinc-100">
-              {{ formatShortDate(store.todayKey) }}
-            </h1>
+          <div class="flex items-center gap-2.5">
+            <img
+              src="/icon.svg"
+              alt="DayFlow"
+              class="h-9 w-9 shrink-0 rounded-xl"
+            />
+            <div>
+              <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">
+                {{ store.state.season.name }}
+              </p>
+              <h1 class="mt-0.5 text-lg font-bold capitalize text-zinc-100">
+                {{ formatShortDate(store.todayKey) }}
+              </h1>
+            </div>
           </div>
 
           <!-- Discrete Rest Mode toggle -->

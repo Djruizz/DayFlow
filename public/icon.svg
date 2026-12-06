@@ -1,6 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="28" fill="#09090b"/>
-  <rect x="8" y="8" width="112" height="112" rx="22" fill="#18181b" stroke="#27272a" stroke-width="2"/>
-  <circle cx="64" cy="64" r="34" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round" stroke-dasharray="165 220" transform="rotate(-90 64 64)"/>
-  <path d="M51 65l9 9 18-20" fill="none" stroke="#f4f4f5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="df-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="df-flow" x1="28" y1="90" x2="98" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="df-ring" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect width="128" height="128" rx="28" fill="url(#df-bg)"/>
+  <rect x="2.5" y="2.5" width="123" height="123" rx="25.5" fill="none" stroke="#27272a" stroke-width="2"/>
+
+  <!-- Subtle radial aura -->
+  <circle cx="64" cy="64" r="44" fill="#10b981" fill-opacity="0.06"/>
+
+  <!-- Daily cycle open arc (clean gap at top-right for spark) -->
+  <path
+    d="M 86 33 A 38 38 0 1 0 97 83"
+    fill="none"
+    stroke="url(#df-ring)"
+    stroke-width="9.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Flowing wave + check momentum mark -->
+  <path
+    d="M 38 66 C 45 58, 50 75, 57 76 C 65 77, 77 56, 91 44"
+    fill="none"
+    stroke="url(#df-flow)"
+    stroke-width="10.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Momentum spark dot in the arc opening -->
+  <circle cx="101" cy="36" r="5.5" fill="#7dd3fc"/>
 </svg>

@@ -7,7 +7,6 @@ import {
   Gift,
   Plus,
   Shield,
-  Sparkles,
   Trash2,
 } from 'lucide-vue-next'
 import {
@@ -178,10 +177,12 @@ function finishOnboarding() {
     <!-- Brand & Step indicator -->
     <div class="mb-6">
       <div class="mb-3 flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
-            <Sparkles class="h-5 w-5" />
-          </div>
+        <div class="flex items-center gap-2.5">
+          <img
+            src="/icon.svg"
+            alt="DayFlow logo"
+            class="h-10 w-10 rounded-xl shadow-sm"
+          />
           <div>
             <h1 class="text-base font-bold tracking-tight text-zinc-100">DayFlow</h1>
             <p class="text-[11px] text-zinc-400">Tus actividades, rutinas y hábitos diarios</p>
