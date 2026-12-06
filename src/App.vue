@@ -59,7 +59,7 @@ function handleFocusComplete(payload: {
     >
       <div
         v-if="store.toast"
-        class="fixed inset-x-0 top-4 z-50 mx-auto max-w-md px-4 pointer-events-none"
+        class="safe-top-offset fixed inset-x-0 z-50 mx-auto max-w-md px-4 pointer-events-none"
       >
         <div
           class="rounded-2xl border px-4 py-2.5 text-center text-xs font-semibold shadow-xl backdrop-blur-md"
@@ -79,7 +79,7 @@ function handleFocusComplete(payload: {
     <OnboardingView v-if="!store.state.season.onboardingCompleted" />
 
     <template v-else>
-      <main class="mx-auto min-h-dvh max-w-md px-4 pt-4">
+      <main class="safe-top mx-auto min-h-dvh max-w-md px-4">
         <TodayView v-if="store.activeTab === 'today'" />
         <RewardsView v-else-if="store.activeTab === 'rewards'" />
         <ProgressView v-else-if="store.activeTab === 'progress'" />

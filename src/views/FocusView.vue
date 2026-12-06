@@ -184,7 +184,7 @@ const ringOffset = computed(() => ringCircumference * (1 - progressRatio.value))
 
 <template>
   <div class="fixed inset-0 z-50 flex flex-col bg-zinc-950 text-zinc-100">
-    <div class="mx-auto flex h-full w-full max-w-md flex-col justify-between px-5 py-6">
+    <div class="safe-top-lg mx-auto flex h-full w-full max-w-md flex-col justify-between px-5 pb-6">
       <!-- Top Bar -->
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2">

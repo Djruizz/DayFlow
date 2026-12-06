@@ -209,22 +209,22 @@ function confirmImport() {
             class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-sm text-zinc-100 focus:border-emerald-500 focus:outline-none"
           />
         </div>
-        <div class="grid grid-cols-2 gap-2.5">
-          <div>
+        <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          <div class="min-w-0">
             <label class="mb-1 block text-xs text-zinc-400">Inicio</label>
             <input
               v-model="startDate"
               type="date"
-              class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-100"
+              class="block w-full min-w-0 max-w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-zinc-100"
             />
           </div>
-          <div>
+          <div class="min-w-0">
             <label class="mb-1 block text-xs text-zinc-400">Fin</label>
             <input
               v-model="endDate"
               type="date"
               :min="startDate"
-              class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-100"
+              class="block w-full min-w-0 max-w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-zinc-100"
             />
           </div>
         </div>

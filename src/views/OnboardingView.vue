@@ -173,7 +173,7 @@ function finishOnboarding() {
 </script>
 
 <template>
-  <div class="mx-auto flex min-h-dvh max-w-md flex-col px-4 py-6">
+  <div class="safe-top-lg mx-auto flex min-h-dvh max-w-md flex-col px-4 pb-6">
     <!-- Brand & Step indicator -->
     <div class="mb-6">
       <div class="mb-3 flex items-center justify-between">
@@ -223,22 +223,22 @@ function finishOnboarding() {
           />
         </div>
 
-        <div class="grid grid-cols-2 gap-3">
-          <div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div class="min-w-0">
             <label class="mb-1.5 block text-xs font-medium text-zinc-400">Fecha de inicio</label>
             <input
               v-model="startDate"
               type="date"
-              class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:outline-none"
+              class="block w-full min-w-0 max-w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-100 focus:border-emerald-500 focus:outline-none"
             />
           </div>
-          <div>
+          <div class="min-w-0">
             <label class="mb-1.5 block text-xs font-medium text-zinc-400">Fecha de fin</label>
             <input
               v-model="endDate"
               type="date"
               :min="startDate"
-              class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:outline-none"
+              class="block w-full min-w-0 max-w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-100 focus:border-emerald-500 focus:outline-none"
             />
           </div>
         </div>
@@ -326,19 +326,19 @@ function finishOnboarding() {
         <div class="grid grid-cols-3 gap-1.5">
           <select
             v-model="newHabitSlot"
-            class="rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-1.5 text-xs text-zinc-200"
+            class="min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-2 text-zinc-200"
           >
             <option v-for="s in TIME_SLOTS" :key="s" :value="s">{{ SLOT_META[s].label }}</option>
           </select>
           <select
             v-model="newHabitCategory"
-            class="rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-1.5 text-xs text-zinc-200"
+            class="min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-2 text-zinc-200"
           >
             <option v-for="c in CATEGORIES" :key="c" :value="c">{{ CATEGORY_META[c].label }}</option>
           </select>
           <select
             v-model="newHabitMode"
-            class="rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-1.5 text-xs text-zinc-200"
+            class="min-w-0 rounded-lg border border-zinc-700 bg-zinc-950 px-2 py-2 text-zinc-200"
           >
             <option value="check">Check</option>
             <option value="focus">Focus</option>
