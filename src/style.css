@@ -54,15 +54,15 @@
 }
 
 html.is-ios-standalone .safe-top {
-  padding-top: max(3.75rem, calc(env(safe-area-inset-top) + 0.75rem));
+  padding-top: max(3.75rem, calc(env(safe-area-inset-top) + 1.25rem));
 }
 
 html.is-ios-standalone .safe-top-lg {
-  padding-top: max(4rem, calc(env(safe-area-inset-top) + 1rem));
+  padding-top: max(4rem, calc(env(safe-area-inset-top) + 1.5rem));
 }
 
 html.is-ios-standalone .safe-top-offset {
-  top: max(3.75rem, calc(env(safe-area-inset-top) + 0.75rem));
+  top: max(3.75rem, calc(env(safe-area-inset-top) + 1.25rem));
 }
 
 .safe-bottom {
