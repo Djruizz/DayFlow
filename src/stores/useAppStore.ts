@@ -222,7 +222,7 @@ export const useAppStore = defineStore('app', () => {
     state.value.redemptions = []
     state.value.lastActiveDate = today
     activeTab.value = 'today'
-    showToast('¡Temporada lista! A por un gran día.', 'emerald')
+    showToast('¡Todo listo en DayFlow! A por un gran día.', 'emerald')
   }
 
   function toggleTask(taskId: string) {
@@ -733,7 +733,7 @@ export const useAppStore = defineStore('app', () => {
       ...state.value.season,
       ...patch,
     }
-    showToast('Temporada actualizada', 'emerald')
+    showToast('Periodo actualizado', 'emerald')
   }
 
   function exportBackup(): string {

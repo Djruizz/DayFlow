@@ -420,7 +420,7 @@ function handleCloseDayConfirm(payload: {
       >
         <Coffee class="h-5 w-5 shrink-0 text-sky-300" />
         <p>
-          <strong>Día de descanso libre.</strong> Tu racha está congelada y hoy no penaliza tus métricas de temporada. Disfruta y recarga energía.
+          <strong>Día de descanso libre.</strong> Tu racha está congelada y hoy no penaliza tus métricas. Disfruta y recarga energía.
         </p>
       </div>
 

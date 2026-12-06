@@ -11,9 +11,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'Ritmo — Productividad de Vacaciones',
-        short_name: 'Ritmo',
-        description: 'App personal 100% local para mantener una rutina equilibrada y gamificada en vacaciones.',
+        name: 'DayFlow — Rutinas y Hábitos Diarios',
+        short_name: 'DayFlow',
+        description: 'App personal 100% local para organizar tus actividades, rutinas y hábitos diarios con gamificación.',
         theme_color: '#09090b',
         background_color: '#09090b',
         display: 'standalone',

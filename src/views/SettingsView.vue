@@ -146,7 +146,7 @@ function handleExport() {
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
   link.href = url
-  link.download = `ritmo-backup-${getTodayKey()}.json`
+  link.download = `dayflow-backup-${getTodayKey()}.json`
   document.body.appendChild(link)
   link.click()
   document.body.removeChild(link)
@@ -190,14 +190,14 @@ function confirmImport() {
   <div class="space-y-5 pb-28">
     <header class="px-1">
       <h1 class="text-xl font-bold text-zinc-100">Configuración</h1>
-      <p class="mt-0.5 text-xs text-zinc-400">Temporada, hábitos base y respaldo local</p>
+      <p class="mt-0.5 text-xs text-zinc-400">Periodo, hábitos base y respaldo local</p>
     </header>
 
     <!-- Season Settings -->
     <section class="space-y-3 rounded-3xl border border-zinc-800/90 bg-zinc-900/75 p-4">
       <div class="flex items-center gap-2">
         <Calendar class="h-4 w-4 text-emerald-400" />
-        <h2 class="text-sm font-semibold text-zinc-100">Datos de la temporada</h2>
+        <h2 class="text-sm font-semibold text-zinc-100">Datos del periodo</h2>
       </div>
 
       <div class="space-y-3">
@@ -233,7 +233,7 @@ function confirmImport() {
           class="w-full rounded-xl bg-zinc-800 py-2.5 text-xs font-semibold text-zinc-100 hover:bg-zinc-700"
           @click="saveSeason"
         >
-          Guardar temporada
+          Guardar periodo
         </button>
       </div>
     </section>

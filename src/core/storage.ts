@@ -2,16 +2,17 @@ import { CURRENT_SCHEMA_VERSION, type AppState, type DailyTask, type PlannedTask
 import { addDays, getTodayKey } from '../utils/dates'
 import { recalculateDayMetrics } from './gamification'
 
-export const STORAGE_KEY = 'ritmo_vacation_app_v1'
+export const STORAGE_KEY = 'dayflow_app_v1'
+export const LEGACY_STORAGE_KEY = 'ritmo_vacation_app_v1'
 
 export function createDefaultState(): AppState {
   const today = getTodayKey()
   return {
     schemaVersion: CURRENT_SCHEMA_VERSION,
     season: {
-      name: 'Mis Vacaciones',
+      name: 'Mi Rutina Diaria',
       startDate: today,
-      endDate: addDays(today, 20),
+      endDate: addDays(today, 29),
       onboardingCompleted: false,
     },
     habits: [],
@@ -29,7 +30,9 @@ export function loadState(): AppState {
     return createDefaultState()
   }
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY)
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_STORAGE_KEY)
     if (!raw) return createDefaultState()
     const parsed = parseAndValidateBackup(raw)
     if (!parsed.ok) return createDefaultState()
@@ -74,7 +77,7 @@ export function parseAndValidateBackup(
       typeof data.season.startDate !== 'string' ||
       typeof data.season.endDate !== 'string'
     ) {
-      return { ok: false, error: 'Faltan los datos de la temporada en el respaldo.' }
+      return { ok: false, error: 'Faltan los datos del periodo en el respaldo.' }
     }
 
     if (!Array.isArray(data.habits) || !Array.isArray(data.rewards) || !Array.isArray(data.redemptions)) {

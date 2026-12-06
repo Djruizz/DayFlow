@@ -34,9 +34,9 @@ const step = ref<1 | 2 | 3>(1)
 
 // Step 1: Season
 const today = getTodayKey()
-const seasonName = ref('Vacaciones Productivas')
+const seasonName = ref('Mi Rutina Diaria')
 const startDate = ref(today)
-const endDate = ref(addDays(today, 20))
+const endDate = ref(addDays(today, 29))
 
 const totalDays = computed(() => getDateRange(startDate.value, endDate.value).length)
 
@@ -134,7 +134,7 @@ const rewards = ref<DraftReward[]>([
   },
   {
     title: 'Comprar un libro o accesorio',
-    description: 'Pequeño gusto personal de temporada',
+    description: 'Pequeño gusto personal',
     costXp: 300,
   },
 ])
@@ -183,8 +183,8 @@ function finishOnboarding() {
             <Sparkles class="h-5 w-5" />
           </div>
           <div>
-            <h1 class="text-base font-bold tracking-tight text-zinc-100">Ritmo</h1>
-            <p class="text-[11px] text-zinc-400">Tu rutina local de vacaciones</p>
+            <h1 class="text-base font-bold tracking-tight text-zinc-100">DayFlow</h1>
+            <p class="text-[11px] text-zinc-400">Tus actividades, rutinas y hábitos diarios</p>
           </div>
         </div>
         <span class="rounded-full border border-zinc-800 bg-zinc-900 px-2.5 py-1 text-xs font-medium text-zinc-400">
@@ -205,19 +205,19 @@ function finishOnboarding() {
     <!-- Step 1: Season -->
     <div v-if="step === 1" class="flex-1 space-y-5">
       <div>
-        <h2 class="text-xl font-bold text-zinc-100">Define tu temporada</h2>
+        <h2 class="text-xl font-bold text-zinc-100">Define tu periodo</h2>
         <p class="mt-1 text-sm text-zinc-400">
-          Usaremos estas fechas para construir tu mapa de calor y métricas. Todo se guarda 100% en tu dispositivo.
+          Usaremos estas fechas para construir tu mapa de calor y métricas diarias. Todo se guarda 100% en tu dispositivo.
         </p>
       </div>
 
       <div class="space-y-4 rounded-2xl border border-zinc-800 bg-zinc-900/70 p-4">
         <div>
-          <label class="mb-1.5 block text-xs font-medium text-zinc-400">Nombre de la temporada</label>
+          <label class="mb-1.5 block text-xs font-medium text-zinc-400">Nombre del periodo o meta</label>
           <input
             v-model="seasonName"
             type="text"
-            placeholder="Ej. Vacaciones de Invierno"
+            placeholder="Ej. Enero Productivo o Rutina 2026"
             class="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:outline-none"
           />
         </div>
@@ -467,7 +467,7 @@ function finishOnboarding() {
         @click="finishOnboarding"
       >
         <Check class="h-4 w-4" />
-        Empezar vacaciones
+        Empezar con DayFlow
       </button>
     </div>
   </div>

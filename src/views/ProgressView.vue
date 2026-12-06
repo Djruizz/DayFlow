@@ -101,7 +101,7 @@ function categoryPercent(cat: (typeof CATEGORIES)[number]): number {
       <p class="text-xs font-medium uppercase tracking-wider text-zinc-400">
         {{ store.state.season.name }}
       </p>
-      <h1 class="mt-0.5 text-xl font-bold text-zinc-100">Progreso y Temporada</h1>
+      <h1 class="mt-0.5 text-xl font-bold text-zinc-100">Progreso y Constancia</h1>
       <p class="mt-0.5 text-xs text-zinc-400">
         {{ formatShortDate(store.state.season.startDate) }} —
         {{ formatShortDate(store.state.season.endDate) }} ({{ seasonDates.length }} días)

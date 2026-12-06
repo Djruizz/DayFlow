@@ -236,13 +236,13 @@ describe('Gamification Engine', () => {
 describe('Local Backup Serialization', () => {
   it('exports and restores valid JSON backup cleanly', () => {
     const state = createDefaultState()
-    state.season.name = 'Vacaciones Verano'
+    state.season.name = 'Ciclo Productivo'
     state.season.onboardingCompleted = true
     const raw = exportBackupJson(state)
     const parsed = parseAndValidateBackup(raw)
     expect(parsed.ok).toBe(true)
     if (parsed.ok) {
-      expect(parsed.state.season.name).toBe('Vacaciones Verano')
+      expect(parsed.state.season.name).toBe('Ciclo Productivo')
       expect(parsed.state.season.onboardingCompleted).toBe(true)
     }
   })
@@ -256,7 +256,7 @@ describe('Local Backup Serialization', () => {
     const legacy = {
       schemaVersion: 1,
       season: {
-        name: 'Vacaciones Legacy',
+        name: 'Ciclo Legacy',
         startDate: '2026-12-01',
         endDate: '2026-12-10',
         onboardingCompleted: true,

@@ -13,7 +13,7 @@ describe('One-off Task Management (Hoy / Mañana / Para después)', () => {
     const today = getTodayKey()
     store.completeOnboarding({
       season: {
-        name: 'Vacaciones Test',
+        name: 'Rutina Test',
         startDate: today,
         endDate: addDays(today, 14),
       },

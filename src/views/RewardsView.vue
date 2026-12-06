@@ -79,7 +79,7 @@ function confirmRedeem() {
         </button>
       </div>
       <p class="mt-2 text-xs text-zinc-400">
-        Acumulados en temporada: {{ store.xpSummary.totalEarned }} XP · Canjeados: {{ store.xpSummary.totalSpent }} XP
+        Acumulados en el periodo: {{ store.xpSummary.totalEarned }} XP · Canjeados: {{ store.xpSummary.totalSpent }} XP
       </p>
     </header>
 
@@ -91,7 +91,7 @@ function confirmRedeem() {
         v-if="store.state.rewards.length === 0"
         class="rounded-2xl border border-dashed border-zinc-800 bg-zinc-900/40 p-6 text-center text-xs text-zinc-400"
       >
-        Aún no tienes recompensas. Crea premios que te motiven a mantener tu ritmo.
+        Aún no tienes recompensas. Crea premios que te motiven a mantener tu constancia diaria.
       </div>
 
       <div
