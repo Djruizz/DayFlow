@@ -179,7 +179,7 @@ function finishOnboarding() {
       <div class="mb-3 flex items-center justify-between">
         <div class="flex items-center gap-2.5">
           <img
-            src="/icon.svg"
+            src="/pwa-192x192.png"
             alt="DayFlow logo"
             class="h-10 w-10 rounded-xl shadow-sm"
           />

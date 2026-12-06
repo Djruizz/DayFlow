@@ -255,7 +255,7 @@ function handleCloseDayConfirm(payload: {
         <div class="flex items-start justify-between gap-2">
           <div class="flex items-center gap-2.5">
             <img
-              src="/icon.svg"
+              src="/pwa-192x192.png"
               alt="DayFlow"
               class="h-9 w-9 shrink-0 rounded-xl"
             />
@@ -719,7 +719,7 @@ function handleCloseDayConfirm(payload: {
     <button
       type="button"
       :aria-label="dayView === 'today' ? 'Agregar tarea puntual para hoy' : 'Planear tarea para mañana'"
-      class="fixed bottom-20 right-4 z-20 flex h-12 w-12 items-center justify-center rounded-full shadow-lg transition-transform active:scale-95 sm:right-[max(1rem,calc(50%-13rem))]"
+      class="fab-bottom fixed right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full shadow-lg transition-transform active:scale-95 sm:right-[max(1rem,calc(50%-13rem))]"
       :class="
         dayView === 'today'
           ? 'bg-emerald-500 text-zinc-950 shadow-emerald-500/25 hover:bg-emerald-400'

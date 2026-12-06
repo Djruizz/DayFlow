@@ -1,47 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="df-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#18181b"/>
-      <stop offset="100%" stop-color="#09090b"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111b27"/>
+      <stop offset="100%" stop-color="#0b111a"/>
     </linearGradient>
-    <linearGradient id="df-flow" x1="28" y1="90" x2="98" y2="34" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="55%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-    <linearGradient id="df-ring" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="#10b981" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.35"/>
+    <linearGradient id="emerald" x1="64" y1="14" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34e89e"/>
+      <stop offset="100%" stop-color="#0a8f63"/>
     </linearGradient>
   </defs>
 
-  <!-- Rounded app tile -->
-  <rect width="128" height="128" rx="28" fill="url(#df-bg)"/>
-  <rect x="2.5" y="2.5" width="123" height="123" rx="25.5" fill="none" stroke="#27272a" stroke-width="2"/>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
 
-  <!-- Subtle radial aura -->
-  <circle cx="64" cy="64" r="44" fill="#10b981" fill-opacity="0.06"/>
-
-  <!-- Daily cycle open arc (clean gap at top-right for spark) -->
+  <!-- Outer concentric ring with top-right gap for checkmark -->
   <path
-    d="M 86 33 A 38 38 0 1 0 97 83"
+    d="M 88 26 A 45 45 0 1 0 104 44"
     fill="none"
-    stroke="url(#df-ring)"
-    stroke-width="9.5"
+    stroke="url(#emerald)"
+    stroke-width="8"
     stroke-linecap="round"
   />
 
-  <!-- Flowing wave + check momentum mark -->
+  <!-- Inner concentric ring with top-right gap for checkmark -->
   <path
-    d="M 38 66 C 45 58, 50 75, 57 76 C 65 77, 77 56, 91 44"
+    d="M 79 38 A 30 30 0 1 0 92 53"
     fill="none"
-    stroke="url(#df-flow)"
-    stroke-width="10.5"
+    stroke="url(#emerald)"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+
+  <!-- Bold checkmark crossing through both gaps -->
+  <path
+    d="M 50 65 L 60 75 L 96 37"
+    fill="none"
+    stroke="url(#emerald)"
+    stroke-width="10"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
-
-  <!-- Momentum spark dot in the arc opening -->
-  <circle cx="101" cy="36" r="5.5" fill="#7dd3fc"/>
 </svg>
